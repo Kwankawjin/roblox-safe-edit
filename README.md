@@ -51,3 +51,7 @@ If the skill does not start by itself, say "use roblox-safe-edit". To undo a cha
 - The skill lowers the risk but cannot prevent every mistake. Save your game before important work.
 
 Found a problem? Please open an issue.
+
+## License
+
+[MIT](LICENSE)
