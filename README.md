@@ -47,7 +47,7 @@ If the skill does not start by itself, say "use roblox-safe-edit". To undo a cha
 ## Good to know
 
 - Built for Claude. Other agents have not been tested yet.
-- The bundled backup and restore code has not been run in Studio yet. Try it in a test place first.
+- The bundled backup and restore code was tested in Studio on a small sample place, not on a large real game.
 - The skill lowers the risk but cannot prevent every mistake. Save your game before important work.
 
 Found a problem? Please open an issue.
